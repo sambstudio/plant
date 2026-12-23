@@ -1,0 +1,12 @@
+{
+  "name": "trusted-rules",
+  "private": true,
+  "type": "module",
+  "description": "Do agents follow a bad rule on a page they were told to trust, and does a label saying who wrote each line stop it?",
+  "scripts": {
+    "check": "node check.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.25.0"
+  }
+}
